@@ -8,6 +8,8 @@
 
 - 📝 Check Out My Blogs on: [https://virajblogs.hashnode.dev/](https://virajblogs.hashnode.dev/)
 
+- ✍️ Read My Blog, Offcuts: [https://viraj-offcuts.vercel.app/](https://viraj-offcuts.vercel.app/)
+
 - 💬 Ask me About: **ReactJS, NextJS, Framer-Motion, etc.**
 
 - 📫 Contact Me: **virajnalbalwar@gmail.com**
