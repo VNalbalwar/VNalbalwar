@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="Viraj Nalbalwar, cloud and systems engineer in Pune. CSE student at COEP Technological University">
+  <style>
+    .serif { font-family: 'Instrument Serif', 'Iowan Old Style', Georgia, serif; }
+    .mono { font-family: 'Geist Mono', 'SFMono-Regular', Menlo, Consolas, monospace; }
+    .rise { animation: rise .9s cubic-bezier(.16,1,.3,1) both; }
+    .d1 { animation-delay: .12s; } .d2 { animation-delay: .24s; }
+    .core { animation: heat 6s ease-in-out infinite; }
+    @keyframes rise { from { transform: translateY(14px); } to { transform: translateY(0); } }
+    @keyframes heat { 0%, 100% { opacity: .16; } 50% { opacity: .95; } }
+    @media (prefers-reduced-motion: reduce) { .rise, .core { animation: none; } .core { opacity: .4; } }
+  </style>
+  <rect width="1200" height="340" rx="22" fill="#0e1020"/>
+  <g class="rise"><text class="mono" x="72" y="74" font-size="19" letter-spacing="3" fill="#8e9bff">CLOUD AND SYSTEMS ENGINEER · PUNE</text></g>
+  <g class="rise d1"><text class="serif" x="68" y="170" font-size="94" fill="#eef0f6">Viraj <tspan font-style="italic">Nalbalwar</tspan></text></g>
+  <g class="rise d2">
+    <text class="mono" x="72" y="222" font-size="18" fill="#a9adc4">I build, and measure, how shared machines</text>
+    <text class="mono" x="72" y="250" font-size="18" fill="#a9adc4">behave under load.</text>
+  </g>
+  <g class="rise d2"><text class="serif" x="72" y="303" font-size="27" font-style="italic" fill="#8b8fa8">CSE student at COEP Technological University</text></g>
+  <g fill="#4a5cff">
+    <rect class="core" x="880" y="86" width="52" height="52" rx="10"/>
+    <rect class="core" x="944" y="86" width="52" height="52" rx="10" style="animation-delay:-1.4s"/>
+    <rect class="core" x="1008" y="86" width="52" height="52" rx="10" style="animation-delay:-3.1s"/>
+    <rect class="core" x="1072" y="86" width="52" height="52" rx="10" style="animation-delay:-4.6s"/>
+    <rect class="core" x="880" y="150" width="52" height="52" rx="10" style="animation-delay:-2.2s"/>
+    <rect class="core" x="944" y="150" width="52" height="52" rx="10" style="animation-delay:-5.2s"/>
+    <rect class="core" x="1008" y="150" width="52" height="52" rx="10" style="animation-delay:-.7s"/>
+    <rect class="core" x="1072" y="150" width="52" height="52" rx="10" style="animation-delay:-3.8s"/>
+  </g>
+  <text class="mono" x="1124" y="232" text-anchor="end" font-size="13" fill="#6d7192">eight cores, uneven heat</text>
+</svg>

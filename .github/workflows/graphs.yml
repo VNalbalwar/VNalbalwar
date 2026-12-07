@@ -1,0 +1,30 @@
+name: Update profile graphs
+
+on:
+  schedule:
+    - cron: "30 18 * * *" # daily, midnight IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/graphs.py", ".github/workflows/graphs.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  graphs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+      - run: python3 scripts/graphs.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if changed
+        run: |
+          git add assets/snake.svg assets/activity.svg assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update profile graphs"
+          git push
